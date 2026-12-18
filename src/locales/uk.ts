@@ -2020,6 +2020,7 @@ export default {
 	"pages.webdav.appPasswords.lastUsedAt": "востаннє використано {date}",
 	"pages.webdav.appPasswords.neverUsed": "ще не використовувався",
 	"pages.webdav.copied": "Скопійовано в буфер обміну",
+	"pages.webdav.copyFailed": "Не вдалося скопіювати. Виділіть текст у полі та скопіюйте його вручну.",
 	"pages.room.progress.empty": "У цьому просторі ще немає завдань, чекбоксів або опитувань.",
 	"pages.room.progress.doneOf": "{done}/{total} виконано",
 	"pages.room.progress.tab.students": "Учні",

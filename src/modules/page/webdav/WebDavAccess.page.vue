@@ -149,7 +149,7 @@
 
 <script setup lang="ts">
 import { buildPageTitle } from "@/utils/pageTitle";
-import { notifySuccess } from "@data-app";
+import { notifyError, notifySuccess } from "@data-app";
 import { AppPassword, CreatedAppPassword, useAppPasswordApi } from "@data-app-password";
 import { mdiCheckCircle, mdiChevronRight, mdiClose, mdiContentCopy } from "@icons/material";
 import { DefaultWireframe } from "@ui-layout";
@@ -198,9 +198,15 @@ const usageLabel = (appPassword: AppPassword) => {
 	return `${createdAt} · ${lastUsed}`;
 };
 
+// Some browsers (embedded views, missing permission) refuse the clipboard. The page must stay as it is then:
+// the secret of a new app password is shown only once and can still be copied by hand.
 const copy = async (text: string) => {
-	await navigator.clipboard.writeText(text);
-	notifySuccess(t("pages.webdav.copied"));
+	try {
+		await navigator.clipboard.writeText(text);
+		notifySuccess(t("pages.webdav.copied"));
+	} catch {
+		notifyError(t("pages.webdav.copyFailed"));
+	}
 };
 
 const onCreate = async () => {

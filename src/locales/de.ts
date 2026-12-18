@@ -2041,6 +2041,7 @@ export default {
 	"pages.webdav.appPasswords.lastUsedAt": "zuletzt verwendet am {date}",
 	"pages.webdav.appPasswords.neverUsed": "noch nie verwendet",
 	"pages.webdav.copied": "In die Zwischenablage kopiert",
+	"pages.webdav.copyFailed": "Kopieren nicht möglich. Bitte markiere den Text im Feld und kopiere ihn von Hand.",
 	"pages.room.progress.empty": "Für diesen Raum gibt es noch keine Aufgaben, Checkboxen oder Umfragen.",
 	"pages.room.progress.doneOf": "{done}/{total} abgeschlossen",
 	"pages.room.progress.tab.students": "Schüler:innen",
