@@ -2009,7 +2009,7 @@ export default {
 	"pages.webdav.structure.level.board": "Área de archivos",
 	"pages.webdav.structure.level.folder": "Carpeta …",
 	"pages.webdav.structure.text":
-		"La unidad de red solo muestra áreas de archivos. Allí las carpetas se pueden anidar sin límite y los archivos pueden estar en cualquier nivel. Las salas y las áreas de archivos se crean en la aplicación web; los tableros normales con secciones y tarjetas no aparecen aquí.",
+		"La unidad de red solo muestra áreas de archivos. Allí las carpetas se pueden anidar sin límite y los archivos pueden estar en cualquier nivel. Una carpeta nueva creada directamente en una sala se convierte en un área de archivos nueva, primero como borrador. Las salas se crean en la aplicación web. Las salas sin área de archivos y los tableros normales con secciones y tarjetas no aparecen aquí.",
 	"pages.webdav.address.title": "Dirección",
 	"pages.webdav.instructions.macos.title": "macOS (Finder)",
 	"pages.webdav.instructions.macos.text":
@@ -2041,6 +2041,7 @@ export default {
 	"pages.webdav.appPasswords.lastUsedAt": "usada por última vez el {date}",
 	"pages.webdav.appPasswords.neverUsed": "nunca usada",
 	"pages.webdav.copied": "Copiado al portapapeles",
+	"pages.webdav.copyFailed": "No se puede copiar. Selecciona el texto del campo y cópialo manualmente.",
 	"pages.room.progress.empty": "Todavía no hay tareas, casillas o encuestas en esta sala.",
 	"pages.room.progress.doneOf": "{done}/{total} completado",
 	"pages.room.progress.tab.students": "Estudiantes",

@@ -1972,7 +1972,7 @@ export default {
 	"pages.webdav.structure.level.board": "File area",
 	"pages.webdav.structure.level.folder": "Folder …",
 	"pages.webdav.structure.text":
-		"The network drive only shows file areas. Folders can be nested to any depth there, and files can sit on every level. Rooms and file areas are created in the web app; regular boards with sections and cards do not appear here.",
+		"The network drive only shows file areas. Folders can be nested to any depth there, and files can sit on every level. A new folder directly in a room becomes a new file area, as a draft at first. Rooms are created in the web app. Rooms without a file area and regular boards with sections and cards do not appear here.",
 	"pages.webdav.address.title": "Address",
 	"pages.webdav.instructions.macos.title": "macOS (Finder)",
 	"pages.webdav.instructions.macos.text":
@@ -2004,6 +2004,7 @@ export default {
 	"pages.webdav.appPasswords.lastUsedAt": "last used on {date}",
 	"pages.webdav.appPasswords.neverUsed": "never used",
 	"pages.webdav.copied": "Copied to clipboard",
+	"pages.webdav.copyFailed": "Copying is not possible. Please select the text in the field and copy it manually.",
 	"pages.room.progress.empty": "There are no assignments, checkboxes or polls in this room yet.",
 	"pages.room.progress.doneOf": "{done}/{total} done",
 	"pages.room.progress.tab.students": "Students",

@@ -2008,7 +2008,7 @@ export default {
 	"pages.webdav.structure.level.board": "Datei-Bereich",
 	"pages.webdav.structure.level.folder": "Ordner …",
 	"pages.webdav.structure.text":
-		"Das Netzlaufwerk zeigt nur Datei-Bereiche. Darin lassen sich Ordner beliebig tief verschachteln, und Dateien liegen auf jeder Ebene. Räume und Datei-Bereiche legst du in der Web-App an, normale Bereiche mit Abschnitten und Karten erscheinen hier nicht.",
+		"Das Netzlaufwerk zeigt nur Datei-Bereiche. Darin lassen sich Ordner beliebig tief verschachteln, und Dateien liegen auf jeder Ebene. Ein neuer Ordner direkt in einem Raum wird ein neuer Datei-Bereich, zuerst als Entwurf. Räume legst du in der Web-App an. Räume ohne Datei-Bereich und normale Bereiche mit Abschnitten und Karten erscheinen hier nicht.",
 	"pages.webdav.address.title": "Adresse",
 	"pages.webdav.instructions.macos.title": "macOS (Finder)",
 	"pages.webdav.instructions.macos.text":
@@ -2041,6 +2041,7 @@ export default {
 	"pages.webdav.appPasswords.lastUsedAt": "zuletzt verwendet am {date}",
 	"pages.webdav.appPasswords.neverUsed": "noch nie verwendet",
 	"pages.webdav.copied": "In die Zwischenablage kopiert",
+	"pages.webdav.copyFailed": "Kopieren nicht möglich. Bitte markiere den Text im Feld und kopiere ihn von Hand.",
 	"pages.room.progress.empty": "Für diesen Raum gibt es noch keine Aufgaben, Checkboxen oder Umfragen.",
 	"pages.room.progress.doneOf": "{done}/{total} abgeschlossen",
 	"pages.room.progress.tab.students": "Schüler:innen",

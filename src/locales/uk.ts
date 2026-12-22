@@ -1988,7 +1988,7 @@ export default {
 	"pages.webdav.structure.level.board": "Файловий розділ",
 	"pages.webdav.structure.level.folder": "Папка …",
 	"pages.webdav.structure.text":
-		"Мережевий диск показує лише файлові розділи. У них папки можна вкладати на будь-яку глибину, а файли можуть бути на кожному рівні. Кімнати та файлові розділи створюються у вебзастосунку; звичайні дошки з розділами та картками тут не показуються.",
+		"Мережевий диск показує лише файлові розділи. У них папки можна вкладати на будь-яку глибину, а файли можуть бути на кожному рівні. Нова папка безпосередньо в кімнаті стає новим файловим розділом, спочатку як чернетка. Кімнати створюються у вебзастосунку. Кімнати без файлового розділу та звичайні дошки з розділами й картками тут не показуються.",
 	"pages.webdav.address.title": "Адреса",
 	"pages.webdav.instructions.macos.title": "macOS (Finder)",
 	"pages.webdav.instructions.macos.text":
@@ -2020,6 +2020,7 @@ export default {
 	"pages.webdav.appPasswords.lastUsedAt": "востаннє використано {date}",
 	"pages.webdav.appPasswords.neverUsed": "ще не використовувався",
 	"pages.webdav.copied": "Скопійовано в буфер обміну",
+	"pages.webdav.copyFailed": "Не вдалося скопіювати. Виділіть текст у полі та скопіюйте його вручну.",
 	"pages.room.progress.empty": "У цьому просторі ще немає завдань, чекбоксів або опитувань.",
 	"pages.room.progress.doneOf": "{done}/{total} виконано",
 	"pages.room.progress.tab.students": "Учні",
