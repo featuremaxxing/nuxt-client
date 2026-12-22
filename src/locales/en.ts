@@ -1972,7 +1972,7 @@ export default {
 	"pages.webdav.structure.level.board": "File area",
 	"pages.webdav.structure.level.folder": "Folder …",
 	"pages.webdav.structure.text":
-		"The network drive only shows file areas. Folders can be nested to any depth there, and files can sit on every level. Rooms and file areas are created in the web app; regular boards with sections and cards do not appear here.",
+		"The network drive only shows file areas. Folders can be nested to any depth there, and files can sit on every level. A new folder directly in a room becomes a new file area, as a draft at first. Rooms are created in the web app. Rooms without a file area and regular boards with sections and cards do not appear here.",
 	"pages.webdav.address.title": "Address",
 	"pages.webdav.instructions.macos.title": "macOS (Finder)",
 	"pages.webdav.instructions.macos.text":
